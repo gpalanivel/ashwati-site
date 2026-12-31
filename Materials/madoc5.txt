@@ -1,0 +1,35 @@
+MA 35100 | Elementary Linear Algebra | Spring 2027 | Indianapolis
+Resource collection 21 December 2026. All resources identified below are independent study resources, not a guarantee of your professor's exact syllabus or assessments.
+
+SECTION AND INSTRUCTOR
+Section 134 / CRN 27614. Official detailed schedule lists Edward Price: https://www.math.purdue.edu/academic/courses/schedule_archive/spring_2027.html . Separate official course listing continues to show TBA, so confirm in myPurdue/Brightspace: https://www.math.purdue.edu/academic/courses/semester/202720/ma35100/index.html .
+Purdue faculty directory (Price in Indianapolis): https://www.math.purdue.edu/people/faculty
+Spring 2026 official course page: https://www.math.purdue.edu/academic/courses/semester/202620/ma35100/index.html . Section 134 lists Siamak Yassemi. No Price-specific MA351 2026 materials found publicly.
+Fall 2026 official course page: https://www.math.purdue.edu/academic/courses/semester/202710/ma35100/index.html
+
+ACTUAL FALL 2026 PURDUE RESOURCES (WEST LAFAYETTE, OTHER INSTRUCTOR)
+Professor Aaron Yip, section 022, course site: https://www.math.purdue.edu/~yipn/351/ . Search index dated Fall 2026; archived page copies may differ as live course page changes. Use direct dated exam pages below. Course site provides weekly topic notes, homework, quizzes and review material.
+Midterm 1, Fall 2026, questions and answer key: https://www.math.purdue.edu/~yipn/351/351-Fall2026-MidtermOne-Soln.html
+Midterm 2, Fall 2026, questions and answer key: https://www.math.purdue.edu/~yipn/351/351-Fall2026-MidtermTwo-Soln.html
+Older complementary practice: Fall 2025 final exam: https://www.math.purdue.edu/~yipn/351/PastFinal-A.html
+Purdue central past exam archive does not list MA351 as a supported course: https://www.math.purdue.edu/academic/courses/oldexams . Do not assume MA265 papers exactly match.
+No public 2026 final located in this search.
+
+TEXTBOOKS
+Fall 2026 section 022: Richard Penney, Linear Algebra: Ideas and Applications, 4th edition (Wiley); other sections use Penney or James McClure's forthcoming course PDF. Official material listings at https://www.math.purdue.edu/academic/courses/semester/202710/ma35100/index.html .
+Spring 2027 lists Penney for several sections, Strang for some, but does not list a text for section 134; do not purchase before confirmation. https://www.math.purdue.edu/academic/courses/semester/202720/ma35100/index.html
+For Penney, the professor site provides an authorized library link (Purdue Career Account required): https://www.math.purdue.edu/~yipn/351/ ; Purdue Course Reserves https://lib.purdue.edu/course_reserves/ .
+
+OPEN TEXTBOOK AND SOLUTIONS (SAVED PDFS; SUPPLEMENTARY, NOT PURDUE-ASSIGNED)
+book.pdf — Jim Hefferon, Linear Algebra, fourth edition, 525 pages. Original author-hosted PDF: https://jheffero.w3.uvm.edu/linearalgebra/book.pdf
+jhanswer.pdf — Jim Hefferon, Answers to Exercises, 404 pages. https://jheffero.w3.uvm.edu/linearalgebra/jhanswer.pdf
+Author site, license CC BY-SA 2.5 or GFDL: https://jheffero.w3.uvm.edu/linearalgebra/ . Original PDFs retained with original filenames for crosslinks.
+Current official site: https://hefferon.net/linearalgebra/ ; supplementary slides, Sage labs, videos and exercise resources also listed there.
+Slides archive: https://jheffero.w3.uvm.edu/linearalgebra/slides.zip (link only).
+Sage lab manual: https://jheffero.w3.uvm.edu/linearalgebra/lab.pdf (link only).
+American Institute of Mathematics open textbook listing: https://textbooks.aimath.org/textbooks/approved-textbooks/hefferon/
+
+TUTOR USE
+Map Yip exams and Hefferon exercises to current learning objectives (elimination, spaces and bases, rank/nullity, maps, inverses/LU, determinants, eigenvalues). Follow Price's official lecture order/notation once available.
+
+GAPS: Price's section syllabus, actual 2026 Indianapolis slides/exams and assigned textbook/edition, 2027 assessment dates. Brightspace https://purdue.brightspace.com/

@@ -1,0 +1,25 @@
+MA 35100 — Elementary Linear Algebra | Spring 2027 | 3 credits
+Source: Student-supplied learning objectives and course description, 21 December 2026. Course description was labeled CS351 in the message; mapped to MA 35100 based on the registered course.
+
+LEARNING OBJECTIVES (supplied)
+1. Solve systems of linear equations using concepts such as vector spaces, linear dependence, and Gaussian elimination.
+2. Understand and test for linear independence, calculate the dimension of vector spaces, and apply the rank-nullity theorem in various contexts.
+3. Define and apply linear transformations, including matrix multiplication, inverses, LU factorization, and coordinate transformations.
+4. Compute and understand determinants, including their use in calculating matrix inverses and practical applications such as volume calculations.
+5. Analyze and compute eigenvectors and eigenvalues, and apply diagonalization techniques.
+
+COURSE DESCRIPTION (supplied)
+Credit Hours: 3.00. Systems of linear equations, finite dimensional vector spaces, matrices, determinants, eigenvalues and eigenvector applications to analytical geometry. Not open to students with credit in MA 26500.
+
+PROPOSED TUTOR SEQUENCE (not the professor's confirmed schedule)
+1. Refresh simultaneous equations, vectors and matrix operations.
+2. Gaussian elimination, echelon forms, pivots and solution sets.
+3. Matrix multiplication, inverses and LU factorization.
+4. Vector spaces, subspaces, span, linear independence and bases.
+5. Dimension, rank, kernel, image and rank-nullity.
+6. Linear transformations, matrix representations and change of coordinates.
+7. Determinants and geometric applications.
+8. Eigenvalues, eigenvectors, diagonalization and applications.
+Use a mix of calculation, concept checks, and proof/justification practice where aligned with current materials.
+
+MISSING: Current class schedule, textbook, grading scheme, exam dates, lecture slides, past papers.
